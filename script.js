@@ -1,11 +1,13 @@
 
-function showMessage() {
+function showMessage() 
+{
     document.getElementById("message").innerHTML =
         "Welcome to our Student Portal!";
 }
 
 document.getElementById("contactForm")
-.addEventListener("submit", function(event) {
+.addEventListener("submit", function(event) 
+{
 
     event.preventDefault();
 
